@@ -1,0 +1,18 @@
+# Archivos compilados de Java
+*.class
+*.jar
+
+# Carpeta bin (bytecode)
+bin/
+videojuego/bin/
+
+# Archivos de puntuaciones (datos locales)
+puntuaciones.txt
+videojuego/puntuaciones.txt
+
+# Configuración local de VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

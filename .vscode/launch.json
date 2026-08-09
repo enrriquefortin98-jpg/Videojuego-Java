@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Juego",
+            "request": "launch",
+            "mainClass": "implementacion.juego",
+            "cwd": "${workspaceFolder}",
+            "classPaths": [
+                "${workspaceFolder}\\Videojuego\\videojuego\\bin"
+            ],
+            "vmArgs": "--module-path \"C:\\javafx\\javafx-sdk-21.0.11\\lib\" --add-modules javafx.controls,javafx.graphics --enable-native-access=javafx.graphics",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        }
+    ]
+}
